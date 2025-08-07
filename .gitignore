@@ -2,3 +2,5 @@ vendor
 runtime
 base.xlsx
 configs.php
+.idea
+.env
